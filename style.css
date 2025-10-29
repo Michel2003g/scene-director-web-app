@@ -1,0 +1,72 @@
+
+:root {
+    --prime-2: #21FF43;
+
+    --grey-1: #12212B;
+    --grey-2: #3C5C71;
+    --grey-3: #8A9BA6;
+    --grey-4: #D9DEE2;
+
+    --online: #21FF8F;
+    --offline: #ED5A55;
+}
+
+body {
+    background-color: var(--grey-1);
+}
+
+* {
+    color: var(--grey-4);
+    font-family: "Poppins", sans-serif;
+    margin: 0px;
+}
+
+
+.card {
+    background-color: var(--grey-2);
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.card > .header {
+    display: flex;
+}
+
+.card > .header > * {
+    padding-right: 4px;
+}
+
+.card .title {
+    font-weight: 600;
+}
+
+.status {
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.online {
+    color: var(--online);
+}
+
+.offline {
+    color: var(--offline);
+}
+
+.progress-container {
+    display: flex;
+}
+
+.progress-body {
+    height: 18px;
+    width: 200px;
+    background-color: var(--grey-3);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-color {
+    height: 18px;
+    width: 20%;
+    background-color: var(--prime-2);
+}
